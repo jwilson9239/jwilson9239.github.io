@@ -268,7 +268,7 @@
 
     <p>
         GitHub:
-        <a href="jarquellwilsonportfolio.com">
+        <a href="jwilson9239.github.io/">
             View my repositories
         </a>
     </p>
