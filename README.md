@@ -15,9 +15,10 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: Great Vibes, cursive;
             background: #f5f7fb;
             color: #263449;
+            font-size: 3rem;
             line-height: 1.7;
         }
 
@@ -158,7 +159,7 @@
 </header>
 
 <div class="hero">
-    <h1>Aspiring Data Analyst</h1>
+    <h1> Data Analyst</h1>
 
     <p>
         Transforming data into meaningful insights
@@ -180,7 +181,8 @@
         My professional background includes more than
         a decade of experience in education, curriculum
         development, professional development, and
-        data-informed decision-making.
+        data-informed decision-making. I have a bachelors degree in Early Childhood Education from          the University of Louisiana at Lafayette. I also hold a masters degree in Instructional     
+        Design and Technology.
     </p>
 
     <p>
